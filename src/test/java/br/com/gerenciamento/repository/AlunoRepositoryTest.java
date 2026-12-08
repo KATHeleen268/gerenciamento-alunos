@@ -58,12 +58,12 @@ public class AlunoRepositoryTest {
     @Test
     public void buscarAlunoPorId() {
         Aluno aluno = alunoRepository.save(
-                criarAluno("Joao", "MAT03", Status.ATIVO));
+                criarAluno("Joao Guilherme", "MAT03", Status.ATIVO));
 
         Aluno encontrado = alunoRepository.findById(aluno.getId()).orElse(null);
 
         Assert.assertNotNull(encontrado);
-        Assert.assertEquals("Joao", encontrado.getNome());
+        Assert.assertEquals("Joao Guilherme", encontrado.getNome());
     }
 
     // Teste 4: pesquisa alunos pelo nome
